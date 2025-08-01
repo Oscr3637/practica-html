@@ -1,16 +1,53 @@
 ---
-
+import Layout from '../layouts/BaseLayout.astro';
+// import Card from '../components/Card.astro';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout>
+  <section>
+    <h1>Soluciones en Fibra Óptica</h1>
+    <p>Diseño, instalación y mantenimiento de redes FTTH, GPON y FTTx en toda Venezuela.</p>
+  </section>
+
+  <section>
+    <h2>Servicios que ofrecemos</h2>
+    <div class="grid">
+      <Card
+        title="Diseño de Redes FTTH"
+        description="Planificación y modelado de redes ópticas con herramientas como RedFTTH y Google Earth."
+        imageUrl="/images/diseno.jpg"
+        link="/servicios/diseno"
+      />
+      <Card
+        title="Instalación de Fibra Óptica"
+        description="Empalmes, conectorización y pruebas OTDR para garantizar calidad y rendimiento."
+        imageUrl="/images/instalacion.jpg"
+        link="/servicios/instalacion"
+      />
+      <Card
+        title="Mantenimiento Preventivo"
+        description="Monitoreo, limpieza y diagnóstico de redes ópticas activas y pasivas."
+        imageUrl="/images/mantenimiento.jpg"
+        link="/servicios/mantenimiento"
+      />
+    </div>
+  </section>
+
+  <section>
+    <h2>¿Por qué elegirnos?</h2>
+    <ul>
+      <li>✅ Experiencia en proyectos GPON y FTTH</li>
+      <li>✅ Herramientas profesionales como OTDR, Fusionadora y RedFTTH</li>
+      <li>✅ Cobertura nacional y atención personalizada</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Contáctanos</h2>
+    <p>Solicita tu presupuesto o agenda una visita técnica.</p>
+    <a href="/contacto" class="btn">Solicitar servicio</a>
+  </section>
+</Layout>
+
+
+
